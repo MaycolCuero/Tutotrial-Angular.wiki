@@ -10,16 +10,16 @@ I am using Visual Studio Code as a tool to build my application.
 First we have to make sure that we have Angular CLI installed. 
 Open command prompt and type below code and press ENTER:
 
->npm install -g @angular/cli -g
+npm install -g @angular/cli -g
 
->Now, open Visual Studio Code and create a project.
+Now, open Visual Studio Code and create a project.
 
->Open TERMINAL in Visual Studio Code and type the following syntax to create a new project. We name it contable.
+Open TERMINAL in Visual Studio Code and type the following syntax to create a new project. We name it contable.
 
->ng new contable
+ng new contable
 
->After that, hit ENTER. It will take a while to create the project.
+After that, hit ENTER. It will take a while to create the project.
 
->Once created, the project should loook like this.
+Once created, the project should loook like this.
 ****
 
