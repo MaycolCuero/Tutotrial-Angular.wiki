@@ -22,40 +22,40 @@ After that, hit ENTER. It will take a while to create the project.
 
 Once created, the project should look like this:
 
-***
-Aqui va la imagen
+![#2_1](https://user-images.githubusercontent.com/31752725/59159739-b1d71800-8a93-11e9-89d2-36627e069a0f.jpg)
 ***
 ## Step 2 create component 
 Now I'm going to create a component called user, for that, I enter the project path in the terminal and write the command.
 
 ng g c usuario
-***
-imagen
+
+
+![component](https://user-images.githubusercontent.com/31752725/59159747-c4e9e800-8a93-11e9-9a3d-3484644cdbec.jpg)
 ***
 
 Next we create a new component with which we perform the user's records
-***
-imagen
+
+![component2](https://user-images.githubusercontent.com/31752725/59159748-c5827e80-8a93-11e9-9ecb-14ea5355a251.jpg)
 ***
 As the user registry has a drop-down list then we create a component for gender which will control the list of genres, we create another component to create or add new genres and the service that will allow us to consume the sent data generated from the API.
-***
-imagen
+
+![component3](https://user-images.githubusercontent.com/31752725/59159749-c5827e80-8a93-11e9-8033-6163ab2abeda.jpg)
 ***
 ## Step 3 create service 
 Now, I will create the service, which establishes the connection to the API through routes and an interface file
-***
-imagen
+
+![servicio](https://user-images.githubusercontent.com/31752725/59159754-c6b3ab80-8a93-11e9-949d-35e88325b4f5.jpg)
 ***
 
 ## Step 4 create interface 
 We create an interface which saves the data sent from the API
-***
-Imagen
+
+![Interfaz u](https://user-images.githubusercontent.com/31752725/59159753-c61b1500-8a93-11e9-80a9-b28d71553dfc.jpg)
 ***
 
 Now we create the interface that temporarily stores the data of the gender.
-***
-imagen
+
+![interfaz g](https://user-images.githubusercontent.com/31752725/59159752-c61b1500-8a93-11e9-8381-53e860199557.jpg)
 ***
 ## Step 5 app.module.ts and app.component.html
 
@@ -67,7 +67,11 @@ After referencing the routes and importing the libraries we configure the app.co
 ***
 imagen
 ***
->Now, we install and configure the angular.json file, where the next line of code should be entered.
-****
-imagen
-***
+>Now, we install bootstrap and configure the angular.json file, where the next line of code should be entered.
+
+### Install bootstrap
+![install bootstrap](https://user-images.githubusercontent.com/31752725/59159751-c5827e80-8a93-11e9-9d80-a85d5d6b204d.jpg)
+
+### Config
+![config b](https://user-images.githubusercontent.com/31752725/59159750-c5827e80-8a93-11e9-9906-7a5b6bff625c.jpg)
+
