@@ -20,6 +20,8 @@ ng new contable
 
 After that, hit ENTER. It will take a while to create the project.
 
-Once created, the project should loook like this.
+Once created, the project should look like this:
+
+
 ****
 
