@@ -182,3 +182,13 @@ Now, we install bootstrap and configure the angular.json file, where the next li
 ### Config
 ![config b](https://user-images.githubusercontent.com/31752725/59159750-c5827e80-8a93-11e9-9906-7a5b6bff625c.jpg)
 
+# Results
+
+### Users list
+![r1](https://user-images.githubusercontent.com/31752725/59161289-945f7980-8aa6-11e9-8a99-50266c2f87e1.jpg)
+
+### New User
+![r3](https://user-images.githubusercontent.com/31752725/59161290-945f7980-8aa6-11e9-8a8b-2a656340000b.jpg)
+
+### New list
+![r4](https://user-images.githubusercontent.com/31752725/59161291-945f7980-8aa6-11e9-8693-080448955d92.jpg)
