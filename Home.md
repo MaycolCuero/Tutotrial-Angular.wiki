@@ -1,12 +1,12 @@
 # Step by step tutorial making a CRUD in angular
-***
->In this tutorial, I will perform CRUD operations in an angular web application, for the back-end, I will assume that I have an API developed together with its database in ASP.NET and on the front-end I will use angular with the styles of bootstrap.
+
+In this tutorial, I will perform CRUD operations in an angular web application, for the back-end, I will assume that I have an API developed together with its database in ASP.NET and on the front-end I will use angular with the styles of bootstrap.
 
 I am using Visual Studio Code as a tool to build my application.
 [Download](https://code.visualstudio.com/)
 ***
 ## Step 1. Build UI Application
->Now, we create the Web application in Angular 7 that will consume Web API.
+Now, we create the Web application in Angular 7 that will consume Web API.
 First we have to make sure that we have Angular CLI installed. 
 Open command prompt and type below code and press ENTER:
 
@@ -60,14 +60,121 @@ Now we create the interface that temporarily stores the data of the gender.
 ## Step 5 app.module.ts and app.component.html
 
 Now, we are going to import necessary libraries and to reference the routes of the views in the class app.module.ts, we write the following code.
-***
-imagen
+
+# app.module.ts
+```javaScript
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+
+
+import { AppRoutingModule } from './app-routing.module';
+import { AppComponent } from './app.component';
+import { UsuarioComponent } from './usuario/usuario.component';
+
+import {HttpClientModule, HttpClient } from '@angular/common/http';
+import { RouterModule, Routes } from '@angular/router';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { NewUsuarioComponent } from './new-usuario/new-usuario.component';
+import { GeneroComponent } from './genero/genero.component';
+import { NewGeneroComponent } from './new-genero/new-genero.component';
+import { RegistroComponent } from './registro/registro.component';
+import { NewRegistroComponent } from './new-registro/new-registro.component';
+
+
+const appRoutes: Routes = [
+  { path: '',
+    component: UsuarioComponent
+  },
+  {path: 'new',
+    component: NewUsuarioComponent
+  },
+  {path: 'new/:id',
+    component: NewUsuarioComponent
+  },
+  {path: 'genero',
+    component: GeneroComponent
+  },
+  {path: 'newGenero',
+    component: NewGeneroComponent
+  },
+  {path: 'newGenero/:id',
+    component: NewGeneroComponent
+  },
+  {path: 'registro',
+    component: RegistroComponent
+  },
+  {path: 'newRegistro',
+    component: NewRegistroComponent
+  },
+  {path: 'newRegistro/:id',
+    component: NewRegistroComponent
+  }
+]
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    UsuarioComponent,
+    NewUsuarioComponent,
+    GeneroComponent,
+    NewGeneroComponent,
+    RegistroComponent,
+    NewRegistroComponent
+  ],
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+    HttpClientModule,
+    FormsModule,
+    ReactiveFormsModule,
+    RouterModule.forRoot(
+      appRoutes
+    )
+  ],
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+
+``` 
 ***
 After referencing the routes and importing the libraries we configure the app.component.html file, we write the following code. 
+
+# app.component.html
+```javaScript
+<nav>
+  <a routerLink="" routerLinkActive="active">
+    <button>Lista de Usuaios</button>
+  </a>
+
+  <a routerLink="/new" routerLinkActive="active">
+    <button>Regsitro de nuevo usuario</button>
+  </a>
+
+  <a routerLink="/genero" routerLinkActive="active">
+    <button>Lista de Generos</button>
+  </a>
+
+  <a routerLink="/newGenero" routerLinkActive="active">
+    <button>Registrar nuevo genero</button>
+  </a>
+
+  <a routerLink="/registro" routerLinkActive="active">
+    <button>Lista de movimientos</button>
+  </a>
+
+  <a routerLink="/newRegistro" routerLinkActive="active">
+    <button>Nuevo movimiento</button>
+  </a>
+  
+</nav>
+<div style="text-align: center">
+  <router-outlet></router-outlet>
+</div>
+```
+
 ***
-imagen
-***
->Now, we install bootstrap and configure the angular.json file, where the next line of code should be entered.
+Now, we install bootstrap and configure the angular.json file, where the next line of code should be entered.
 
 ### Install bootstrap
 ![install bootstrap](https://user-images.githubusercontent.com/31752725/59159751-c5827e80-8a93-11e9-9d80-a85d5d6b204d.jpg)
